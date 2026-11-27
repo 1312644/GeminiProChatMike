@@ -585,6 +585,9 @@ donghua,https://live.metshop.top/huya/29465876
 硬汉动作片,https://live.metshop.top/huya/29465873
 美恐前三季,https://live.metshop.top/huya/23860049
 古灵精探,https://live.metshop.top/huya/31091289
+mov,https://live.metshop.top/huya/31235261
+nazha,https://live.metshop.top/huya/31093836
+nazha,https://live.metshop.top/huya/31014063
 体育,#genre#
 CCTV5,https://cdn16.163189.xyz/163189/cctv5
 CCTV5,http://38.75.136.137:98/gslb/dsdqbv/cctv5hd.m3u8?auth=test20251009
